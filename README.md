@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/media/triangles.webp" width="100%" alt="Square tiles illustrate the shapes of a symmetric matrix, a lower triangular factor and its transpose.">
+</p>
+
 # OpenMP Cholesky Factorization
 
 This repository contains a CPU-only Cholesky factorization implementation for dense symmetric positive-definite matrices. The code is written in C++, operates in place on a row-major `double*` matrix, and is developed through tagged milestone versions from a serial baseline to an OpenMP-optimized implementation. The repository also includes tests, reproducible benchmark runners, archived milestone snapshots, and CSD3 submission scripts.
